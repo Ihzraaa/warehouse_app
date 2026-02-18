@@ -1,0 +1,37 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+main
+
+# Test files
+*.test
+*.out
+
+# Go workspace
+.vscode/
+.idea/
+
+# Documentation
+*.md
+!README.md
+
+# Temp files
+*.tmp
+*.log
+
+# Git
+.git/
+.gitignore
+
+# Environment
+.env.local
+
+# Docs (generated)
+docs/
+
+# Scripts
+*.bat
+*.ps1
